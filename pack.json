@@ -1,0 +1,100 @@
+{
+  "id": "com_oparada_BallistaWallpapers",
+  "name": "Ballista Touch Strip Wallpapers",
+  "version": "1.0.0",
+  "author": "oparada1988",
+  "license": "GPL-3.0-or-later",
+  "type": "wallpaper_pack",
+  "animated": true,
+  "wallpaper_targets": [
+    "touch_strip"
+  ],
+  "description": "Official Touch Strip-only wallpaper pack for Elgato Stream Deck + and Stream Deck + XL featuring 4 crisp static 800x100 PNGs and 3 zero-jitter 32-bit lossless animated WebP wallpapers.",
+  "preview": "assets/icon.png",
+  "wallpapers": [
+    {
+      "id": "solar_system_static",
+      "name": "Solar System (Static)",
+      "file": "wallpapers/solar_system_static.png",
+      "thumbnail": "thumbnails/solar_system_static.png",
+      "target": "touch_strip",
+      "animated": false,
+      "recommended_devices": [
+        "StreamDeckPlus",
+        "StreamDeckPlusXL"
+      ]
+    },
+    {
+      "id": "solar_system_orbit",
+      "name": "Solar System Orbit (Animated)",
+      "file": "wallpapers/solar_system_orbit.webp",
+      "thumbnail": "thumbnails/solar_system_orbit.png",
+      "target": "touch_strip",
+      "animated": true,
+      "recommended_devices": [
+        "StreamDeckPlus",
+        "StreamDeckPlusXL"
+      ]
+    },
+    {
+      "id": "obsidian_grid_static",
+      "name": "Obsidian Perspective Grid (Static)",
+      "file": "wallpapers/obsidian_grid_static.png",
+      "thumbnail": "thumbnails/obsidian_grid_static.png",
+      "target": "touch_strip",
+      "animated": false,
+      "recommended_devices": [
+        "StreamDeckPlus",
+        "StreamDeckPlusXL"
+      ]
+    },
+    {
+      "id": "obsidian_grid_motion",
+      "name": "Obsidian Perspective Grid (Animated)",
+      "file": "wallpapers/obsidian_grid_motion.webp",
+      "thumbnail": "thumbnails/obsidian_grid_motion.png",
+      "target": "touch_strip",
+      "animated": true,
+      "recommended_devices": [
+        "StreamDeckPlus",
+        "StreamDeckPlusXL"
+      ]
+    },
+    {
+      "id": "violet_grid_static",
+      "name": "Midnight Violet Grid (Static)",
+      "file": "wallpapers/violet_grid_static.png",
+      "thumbnail": "thumbnails/violet_grid_static.png",
+      "target": "touch_strip",
+      "animated": false,
+      "recommended_devices": [
+        "StreamDeckPlus",
+        "StreamDeckPlusXL"
+      ]
+    },
+    {
+      "id": "violet_grid_motion",
+      "name": "Midnight Violet Grid (Animated)",
+      "file": "wallpapers/violet_grid_motion.webp",
+      "thumbnail": "thumbnails/violet_grid_motion.png",
+      "target": "touch_strip",
+      "animated": true,
+      "recommended_devices": [
+        "StreamDeckPlus",
+        "StreamDeckPlusXL"
+      ]
+    },
+    {
+      "id": "seigaiha_midnight",
+      "name": "Midnight Seigaiha Waves (Static)",
+      "file": "wallpapers/seigaiha_midnight.png",
+      "thumbnail": "thumbnails/seigaiha_midnight.png",
+      "target": "touch_strip",
+      "animated": false,
+      "recommended_devices": [
+        "StreamDeckPlus",
+        "StreamDeckPlusXL"
+      ]
+    }
+  ]
+}
